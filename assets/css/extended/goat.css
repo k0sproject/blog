@@ -1,0 +1,11 @@
+/* GoAT puts glyphs on an 8px grid but sizes them 1em. Size the <svg> so that
+ * a monospace glyph (about 0.6em wide) fits a cell: 8px / 0.6 = 13.3px, minus
+ * a bit to leave a gap between glyphs. */
+.goat svg {
+  font-size: 13.2px;
+}
+
+.goat.svg-container {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
