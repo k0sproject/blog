@@ -18,6 +18,8 @@ params:
   showShareButtons: true
   descriptions: true
   author: k0sproject authors
+  assets:
+    safari_pinned_tab: favicon.svg
   homeInfoParams:
     Title: The Zero Friction Kubernetes Blog
     Content: Official blog of the k0sproject community
